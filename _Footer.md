@@ -1,1 +1,0 @@
-![graph](https://github.com/Shafeen1905/Pertinent-information/blob/master/amf.png?raw=true)

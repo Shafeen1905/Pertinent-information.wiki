@@ -31,16 +31,7 @@ Tractor use by region, 1961–2000
  the Baltic States, ex-Asian Soviet Republics are excluded.
 5. LAC includes Latin America and the Caribbean.
 6. Near East includes all mid-Eastern countries and North African Arab countries.
-14
-12
-10
-8
-6
-4
-2
-0
-1961 1970 1980 1990 2000
-Years
+
 Asia
 North
 America
